@@ -22,9 +22,9 @@ Hackathon Team Sign up helps students who want to join a hackathon by checking t
 
 ## Team
 
-Ghaithan Alzahrani (zx2a), Product Owner
+Ghaithan Ayman Alzahrani (zx2a), Product Owner
 
-fsl95, Software Developer
+Faisal Bandar Alotaibi (fsl95), Software Developer
 
 Omar Majed Alsubhi (Amazing-tech623), QA Tester
 
