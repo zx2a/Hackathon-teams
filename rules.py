@@ -20,14 +20,9 @@ def can_register(members: int, has_designer: bool, hours_before_start: int) -> b
 
 
 def team_status(members: int, hours_since_drop: int) -> str:
-    """Return a team's status after a member drops out.
-
-    "active"    the team still has enough members
-    "waiting"   the team is short, and its 24 hours to replace her are not over
-    "cancelled" the team is short, and its 24 hours are over
-    """
+    """Return a team's status after a member drops out."""
     if members >= MIN_MEMBERS:
         return "active"
-    if hours_since_drop < GRACE_HOURS:
+    if hours_since_drop <= GRACE_HOURS:
         return "waiting"
     return "cancelled"
